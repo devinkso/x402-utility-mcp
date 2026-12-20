@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.devinkso/x402-utility-mcp",
+  "title": "x402 utility",
+  "description": "Pay-per-call domain trust reports, JSON extraction, translation and gas prices, paid via x402",
+  "repository": {
+    "url": "https://github.com/devinkso/x402-utility-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://x402utility.com",
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "x402-utility-mcp",
+      "version": "0.1.1",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        { "name": "X402_PRIVATE_KEY", "description": "Key of a small wallet holding USDC on Base that pays for calls. Without it only list_services works.", "isRequired": false, "isSecret": true, "format": "string" },
+        { "name": "X402_MAX_SPEND_USD", "description": "Most the server will spend before it is restarted (default 1)", "isRequired": false, "format": "string" },
+        { "name": "X402_MAX_PER_CALL_USD", "description": "Most it will pay for any single call (default 0.05)", "isRequired": false, "format": "string" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "x402-utility-mcp",
+  "version": "0.1.1",
+  "mcpName": "io.github.devinkso/x402-utility-mcp",
+  "description": "MCP server that lets Claude, Cursor and other MCP clients call the x402 utility API, paying per call in USDC on Base",
+  "type": "module",
+  "bin": {
+    "x402-utility-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@x402/evm": "^2.33.0",
+    "@x402/fetch": "^2.33.0",
+    "viem": "^2.58.10",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "license": "MIT",
+  "homepage": "https://x402utility.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/devinkso/x402-utility-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "x402",
+    "usdc",
+    "base",
+    "domain",
+    "dns",
+    "dmarc",
+    "translation",
+    "json-extraction",
+    "gas-price",
+    "claude",
+    "cursor"
+  ]
+}
