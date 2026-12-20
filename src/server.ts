@@ -49,7 +49,7 @@ export const TOOL_DESCRIPTIONS = {
     "Paid ($0.001 USDC on Base). Live gas price in gwei and latest block number for Ethereum, Base, Arbitrum, Optimism and Polygon in one call, " +
     "for picking the cheapest chain or timing a transaction.",
   domain_report:
-    "Paid ($0.02 USDC on Base). One call returns a domain's trust signals: A/AAAA/MX/NS/CAA records, SPF and DMARC, registration and expiry dates, " +
+    "Paid ($0.01 USDC on Base). One call returns a domain's trust signals: A/AAAA/MX/NS/CAA records, SPF and DMARC, registration and expiry dates, " +
     "registrar, the live TLS certificate and a short AI risk rating (low, medium or high) with flags. " +
     "Useful for vetting a link, email sender, vendor or counterparty before paying, clicking or replying. Not charged if the domain is not found.",
   translate:

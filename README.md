@@ -8,7 +8,7 @@ Lets Claude (Desktop, Code), Cursor and any other MCP client use the x402 utilit
 | `gas_prices` | $0.001 | Gas price and block number for Ethereum, Base, Arbitrum, Optimism, Polygon |
 | `translate` | $0.005 | Translate text, detect the source language |
 | `extract_json` | $0.01 | Pull JSON matching your JSON Schema out of text, HTML or Markdown |
-| `domain_report` | $0.02 | One-call domain trust check: DNS, SPF/DMARC, registration and expiry dates, TLS certificate and an AI risk rating, for vetting a link, sender or vendor |
+| `domain_report` | $0.01 | One-call domain trust check: DNS, SPF/DMARC, registration and expiry dates, TLS certificate and an AI risk rating, for vetting a link, sender or vendor |
 
 Calls that fail are not charged. AI outputs carry a notice that they may contain mistakes.
 
