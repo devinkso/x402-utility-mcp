@@ -54,7 +54,7 @@ To run from a local copy instead: `npm ci && npm run build`, then use `node /ful
 
 ## Releasing
 
-Bump `version` in both `package.json` and `server.json`, commit, then push a tag such as `v0.1.2`. The Publish workflow tests and builds the package, publishes it to npm (needs the `NPM_TOKEN` repository secret) and publishes `server.json` to the official MCP Registry as `io.github.devinkso/x402-utility-mcp`.
+Bump `version` in both `package.json` and `server.json`, commit, then push a tag such as `v0.1.2`. The Publish workflow tests and builds the package, publishes it to npm through npm trusted publishing (set up once on npmjs.com under the package's Settings > Trusted publishing; no token needed) and publishes `server.json` to the official MCP Registry as `io.github.devinkso/x402-utility-mcp`.
 
 ## License
 
