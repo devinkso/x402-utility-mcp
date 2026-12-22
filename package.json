@@ -1,6 +1,6 @@
 {
   "name": "x402-utility-mcp",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "mcpName": "io.github.devinkso/x402-utility-mcp",
   "description": "MCP server that lets Claude, Cursor and other MCP clients call the x402 utility API, paying per call in USDC on Base",
   "type": "module",

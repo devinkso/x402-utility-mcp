@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/devinkso/x402-utility-mcp/main/assets/logo.png" alt="x402 Utility logo" width="96" align="right">
+
 # x402 utility MCP server
 
 Lets Claude (Desktop, Code), Cursor and any other MCP client use the x402 utility API. Each paid tool call is paid in USDC on Base from the user's own wallet, with a spending cap.

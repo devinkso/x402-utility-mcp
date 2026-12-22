@@ -6,7 +6,7 @@ import { z } from "zod";
 import { Budget, atomicToUsd, usdToAtomic } from "./budget.js";
 
 const BASE_MAINNET = "eip155:8453";
-export const VERSION = "0.1.1";
+export const VERSION = "0.1.2";
 
 export interface Settings {
   apiUrl: string;

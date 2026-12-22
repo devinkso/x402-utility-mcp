@@ -8,17 +8,44 @@
     "source": "github"
   },
   "websiteUrl": "https://x402utility.com",
-  "version": "0.1.1",
+  "icons": [
+    {
+      "src": "https://x402utility.com/logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "1024x1024"
+      ]
+    }
+  ],
+  "version": "0.1.2",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "x402-utility-mcp",
-      "version": "0.1.1",
-      "transport": { "type": "stdio" },
+      "version": "0.1.2",
+      "transport": {
+        "type": "stdio"
+      },
       "environmentVariables": [
-        { "name": "X402_PRIVATE_KEY", "description": "Key of a small wallet holding USDC on Base that pays for calls. Without it only list_services works.", "isRequired": false, "isSecret": true, "format": "string" },
-        { "name": "X402_MAX_SPEND_USD", "description": "Most the server will spend before it is restarted (default 1)", "isRequired": false, "format": "string" },
-        { "name": "X402_MAX_PER_CALL_USD", "description": "Most it will pay for any single call (default 0.05)", "isRequired": false, "format": "string" }
+        {
+          "name": "X402_PRIVATE_KEY",
+          "description": "Key of a small wallet holding USDC on Base that pays for calls. Without it only list_services works.",
+          "isRequired": false,
+          "isSecret": true,
+          "format": "string"
+        },
+        {
+          "name": "X402_MAX_SPEND_USD",
+          "description": "Most the server will spend before it is restarted (default 1)",
+          "isRequired": false,
+          "format": "string"
+        },
+        {
+          "name": "X402_MAX_PER_CALL_USD",
+          "description": "Most it will pay for any single call (default 0.05)",
+          "isRequired": false,
+          "format": "string"
+        }
       ]
     }
   ]
